@@ -1,0 +1,36 @@
+{
+  "name": "fulala-3d-menu-customizer",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Fulala — 3D food menu customizer for kiosks, iPad & mobile. Nuxt + TresJS + Theatre.js + GSAP + UnoCSS.",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.5.5",
+    "@theatre/core": "^0.7.2",
+    "@theatre/studio": "^0.7.2",
+    "@tresjs/cientos": "^4.0.3",
+    "@tresjs/nuxt": "^3.0.7",
+    "@vueuse/core": "^11.3.0",
+    "gsap": "^3.12.5",
+    "nuxt": "^3.13.2",
+    "pinia": "^2.2.6",
+    "three": "^0.169.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@iconify-json/ph": "^1.2.1",
+    "@types/three": "^0.169.0",
+    "@unocss/nuxt": "^0.64.1",
+    "@vite-pwa/nuxt": "^0.10.6",
+    "sass": "^1.81.0",
+    "typescript": "^5.6.3",
+    "vue-tsc": "^2.1.10"
+  }
+}

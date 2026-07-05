@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light;
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#__nuxt {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff8f0;
+  color: #241b16;
+  font-family: Inter, system-ui, sans-serif;
+  /* Kiosk: never select/drag UI, never bounce-scroll the shell. */
+  -webkit-user-select: none;
+  user-select: none;
+  overscroll-behavior: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+/* Honor users who ask for less motion — game feel degrades gracefully. */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
